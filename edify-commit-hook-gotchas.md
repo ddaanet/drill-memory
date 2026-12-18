@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 4999475a-c8cc-4142-9a21-cb94ed911b38
-  modified: 2026-12-02T16:21:47.984Z
+  modified: 2026-12-17T20:51:31.914Z
 ---
 
 Three commit-time hook behaviors in the edify parent repo, learned the hard
@@ -51,7 +51,7 @@ Confirm no real `git` binary is running (`ps -eo pid,comm | awk '$2=="git"'`)
 before ever removing it.
 
 Also: `just precommit` from the agent shell needs `.venv/bin` on PATH
-(`PATH=/Users/david/code/edify/.venv/bin:$PATH just precommit`) and
+(`PATH=$PWD/.venv/bin:$PATH just precommit`, from the repo root) and
 `dangerouslyDisableSandbox` for `uv`; without the venv, ruff/mypy/pytest are
 "command not found".
 
